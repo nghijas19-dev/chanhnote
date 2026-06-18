@@ -1,4 +1,4 @@
-# Local visual notetaking webapp
+# Local visual moodboard webapp
 
 Made for personal use, planning to implement more custom tools.
 
